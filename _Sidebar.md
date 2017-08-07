@@ -19,7 +19,7 @@
 
 3. [Defining a cgMLST schema](3.-cgMLST-definition)
  * 3.1 How to define a core genome MLST schema
- * 3.2 Evaluate wgMLST call quality per genome
+ * 3.2 Evaluate genome quality impact on Allele Call
  * 3.3 Creating a clean allelic profile for PHYLOViZ
 
 4. [Schema Evaluation](4.-Schema-Evaluation)
