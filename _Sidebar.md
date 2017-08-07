@@ -1,4 +1,4 @@
-# ChewBBACA wiki contents
+# Contents
 [Homepage](https://github.com/mickaelsilva/chewBBACA/wiki)
 
 0. [Setting up chewBBACA](0.-Setting-up-chewBBACA)
@@ -18,8 +18,9 @@
  * 2.2. Performing the Allele Calling on a slurm cluster
 
 3. [Defining a cgMLST schema](3.-cgMLST-definition)
- * 3.1 Evaluate wgMLST call quality per genome
- * 3.2 Creating a clean allelic profile for PHYLOViZ
+ * 3.1 How to define a core genome MLST schema
+ * 3.2 Evaluate wgMLST call quality per genome
+ * 3.3 Creating a clean allelic profile for PHYLOViZ
 
 4. [Schema Evaluation](4.-Schema-Evaluation)
 
