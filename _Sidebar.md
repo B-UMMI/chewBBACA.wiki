@@ -20,5 +20,7 @@
 3. [Defining a cgMLST schema](3.-cgMLST-definition)
  * 3.1 Evaluate wgMLST call quality per genome
  * 3.2 Creating a clean allelic profile for PHYLOViZ
-4. [Schema Evaluation](SchemaEval)
-5. [Step by step example](https://github.com/B-UMMI/chewBBACA_tutorial)
+
+4. [Schema Evaluation](4.-Schema-Evaluation)
+
+5. [Step by step tutorial example](https://github.com/B-UMMI/chewBBACA_tutorial)
