@@ -15,7 +15,8 @@
 
 2. [Allele Calling](2.-Allele-Calling)
  * 2.1. What is an allele?
- * 2.2. Performing the Allele Calling on a slurm cluster
+ * 2.2. Performing the Allele Call
+ * 2.3. Performing the Allele Calling on a slurm cluster
 
 3. [Defining a cgMLST schema](3.-cgMLST-definition)
  * 3.1 How to define a core genome MLST schema
