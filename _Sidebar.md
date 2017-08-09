@@ -24,5 +24,9 @@
  * 3.3 Creating the cgMLST schema
 
 4. [Schema Evaluation](4.-Schema-Evaluation)
+ * 4.1 How to use
+ * 4.2 Main page
+ * 4.3 Locus individual page
+ * 4.4 Extra output
 
 5. [Step by step tutorial example](https://github.com/B-UMMI/chewBBACA_tutorial)
