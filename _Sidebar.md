@@ -12,7 +12,8 @@
  * 1.1 What is a Schema and how is it defined
  * 1.2 Create your wgMLST schema
  * 1.3 Performing Allele Calling
- * 1.4 Evaluating the wgMLST schema
+ * 1.4 Using an external schema
+ * 1.5 Evaluating the wgMLST schema
 
 2. [Allele Calling](2.-Allele-Calling)
  * 2.1. What is an allele?
