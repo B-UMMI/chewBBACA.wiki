@@ -1,5 +1,5 @@
 # Contents
-[Homepage](https://github.com/mickaelsilva/chewBBACA/wiki)
+[Homepage](https://github.com/B-UMMI/chewBBACA/wiki)
 
 0. [Setting up chewBBACA](0.-Setting-up-chewBBACA)
  * 0.1 Installing chewBBACA
