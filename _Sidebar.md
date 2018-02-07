@@ -4,7 +4,7 @@
 0. [Setting up chewBBACA](0.-Setting-up-chewBBACA)
  * 0.1 Installing chewBBACA
  * 0.2 Software dependencies
- * 0.3 PATH settings for chewBBACA
+ * 0.3 Species specific prodigal training
  * 0.4 Folder structure
  * 0.5 Other important notes
 
