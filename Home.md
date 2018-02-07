@@ -6,7 +6,7 @@ chewBBACA is a comprehensive pipeline for the creation and validation of whole g
 
 This wiki was created with the dual purpose of serving as readme file and tutorial for the software.
 
-chewBBACA is currently being developed in python 3.0 (https://github.com/B-UMMI/chewBBACA/tree/chewbbaca_py3).
+chewBBACA is now in python 3.0, we advise the usage of pip to install chewBBACA now.
 
 A preprint of this work with the title "**chewBBACA: A complete suite for gene-by-gene schema creation and strain identification**" is available in [BioRxiv](https://www.biorxiv.org/content/early/2017/10/23/173146)
 
