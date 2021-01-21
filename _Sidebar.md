@@ -27,8 +27,8 @@
 
 4. [Schema Evaluation](4.-Schema-Evaluation)
  * 4.1 How to use
- * 4.2 Main page
- * 4.3 Locus individual page
- * 4.4 Extra output
+ * 4.2 Output
+ * 4.3 Main report components
+ * 4.4 Individual Report Components
 
 5. [Step by step tutorial example](https://github.com/B-UMMI/chewBBACA_tutorial)
