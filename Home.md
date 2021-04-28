@@ -22,12 +22,12 @@ The general workflow of chewBBACA is represented in the following image:
 ![pipeline example](http://i.imgur.com/aqNsv7i.png)
 
 ## Tutorial contents
-0. [Setting up the analysis](0.-Setting-up-chewBBACA)
-1. [wgMLST schema creation](1.-Schema-Creation)
-2. [Allele call using the wgMLST schema](2.-Allele-Calling)
-3. [Defining a cgMLST schema from the wgMLST schema](3.-cgMLST-definition)
-4. [Evaluate your schema](4.-Schema-Evaluation)
-5. [Step-by-Step example of usage](https://github.com/B-UMMI/chewBBACA_tutorial)
+0. [Setting up chewBBACA](0.-Setting-up-chewBBACA)
+1. [Schema Creation](1.-Schema-Creation)
+2. [Allele Calling](2.-Allele-Calling)
+3. [cgMLST definition](3.-cgMLST-definition)
+4. [Schema Evaluation](4.-Schema-Evaluation)
+5. [Step-by-Step tutorial](https://github.com/B-UMMI/chewBBACA_tutorial)
 
 ## Funding
 
