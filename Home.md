@@ -6,9 +6,14 @@ chewBBACA is a comprehensive pipeline for the creation and validation of whole g
 
 This wiki was created with the dual purpose of serving as readme file and tutorial for the software.
 
-chewBBACA is now in python 3.0, we advise the usage of pip to install chewBBACA now.
+chewBBACA only works with **python 3** (automatic testing for Python 3.7 and Python 3.8 with GitHub Actions). We strongly recommend that users install and use BLAST 2.9.0+ with chewBBACA, as chewBBACA's processes have been extensively tested with that version of BLAST.
 
-A preprint of this work with the title "**chewBBACA: A complete suite for gene-by-gene schema creation and strain identification**" is available in [BioRxiv](https://www.biorxiv.org/content/early/2017/10/23/173146)
+chewBBACA has been published (version 2.0.5 at the time) in Microbial Genomics under the title:
+**chewBBACA: A complete suite for gene-by-gene schema creation and strain identification**  - [Link to paper](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000166) 
+
+When using chewBBACA please use the following citation:
+
+Silva M, Machado M, Silva D, Rossi M, Moran-Gilad J, Santos S, Ramirez M, Carriço J. 15/03/2018. M Gen 4(3): [doi:10.1099/mgen.0.000166](doi:10.1099/mgen.0.000166)
 
 Use [BBACA gitter](https://gitter.im/BBACA/Lobby) for direct chat interaction.
 
